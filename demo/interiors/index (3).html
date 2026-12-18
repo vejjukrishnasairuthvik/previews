@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover">
+<title>Sample Interiors Studio</title>
+<style>*, *::before, *::after { box-sizing: border-box; }
+html, body, #root { margin: 0; padding: 0; }
+body { background: #f7f3ee; -webkit-text-size-adjust: 100%; }
+.pv-root { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: #241c16; font-size: 16px; line-height: 1.6; }
+.pv-wrap { width: 100%; max-width: 760px; margin: 0 auto; padding: 0 18px; }
+.pv-bar { background: #2a211b; color: #efe6dc; font-size: 11.5px; line-height: 1.4; padding: 8px 14px; text-align: center; }
+.pv-top { background: #ffffff; border-bottom: 1px solid #e6ddd2; }
+.pv-top-inner { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 11px 18px; }
+.pv-brand { font-size: 15.5px; font-weight: 650; color: #2a211b; letter-spacing: -0.01em; line-height: 1.25; }
+.pv-top-call { flex: 0 0 auto; font-size: 14px; font-weight: 650; color: #2a211b; text-decoration: none; border: 1px solid #2a211b; border-radius: 999px; padding: 8px 16px; min-height: 38px; display: inline-flex; align-items: center; }
+.pv-hero { color: #faf6f0; padding: 26px 0 30px; }
+.pv-pill { display: inline-flex; align-items: center; gap: 7px; background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.18); border-radius: 999px; padding: 6px 12px; font-size: 13px; margin: 0 0 16px; color: #e9f1ec; }
+.pv-stars { display: inline-flex; gap: 2px; color: #d9a24a; }
+.pv-hero h1 { margin: 0 0 10px; font-size: 29px; line-height: 1.15; font-weight: 650; letter-spacing: -0.02em; }
+.pv-sub { margin: 0 0 20px; font-size: 16px; line-height: 1.55; color: #e8ddd0; max-width: 32em; }
+.pv-cta { display: flex; flex-direction: column; gap: 10px; }
+.pv-btn { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 54px; padding: 0 18px; border-radius: 12px; font-size: 16px; font-weight: 650; text-decoration: none; }
+.pv-btn-wa { background: #25d366; color: #06301a; }
+.pv-btn-ghost { background: rgba(255,255,255,0.08); color: #faf6f0; border: 1px solid rgba(255,255,255,0.35); }
+.pv-btn-outline { background: transparent; color: #faf6f0; border: 1px solid rgba(255,255,255,0.45); }
+.pv-section { padding: 32px 0; background: #ffffff; }
+.pv-alt { background: #f2ebe2; }
+.pv-eyebrow { margin: 0 0 4px; font-size: 11.5px; letter-spacing: 0.14em; text-transform: uppercase; color: #8d7a68; font-weight: 600; }
+.pv-section h2 { margin: 0 0 16px; font-size: 22px; line-height: 1.25; font-weight: 650; letter-spacing: -0.01em; color: #2a211b; }
+.pv-cards, .pv-team, .pv-reviews { display: grid; grid-template-columns: 1fr; gap: 12px; }
+.pv-card { background: #ffffff; border: 1px solid #e6ddd2; border-radius: 16px; padding: 18px; }
+.pv-icon { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 12px; color: #2a211b; margin-bottom: 12px; }
+.pv-card h3 { margin: 0 0 6px; font-size: 16.5px; font-weight: 650; line-height: 1.3; }
+.pv-card p { margin: 0; font-size: 15px; line-height: 1.5; color: #5f5348; }
+.pv-person { display: flex; align-items: center; gap: 14px; background: #ffffff; border: 1px solid #e6ddd2; border-radius: 16px; padding: 16px; }
+.pv-mono { flex: 0 0 auto; width: 46px; height: 46px; border-radius: 50%; color: #faf6f0; display: inline-flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 650; letter-spacing: 0.04em; }
+.pv-person h3 { margin: 0 0 2px; font-size: 16px; font-weight: 650; }
+.pv-person p { margin: 0; font-size: 14.5px; color: #665a4e; }
+.pv-review { margin: 0; background: #fdfaf6; border: 1px solid #e6ddd2; border-radius: 16px; padding: 18px; }
+.pv-stars-lg { margin-bottom: 10px; }
+.pv-review blockquote { margin: 0 0 10px; font-size: 15.5px; line-height: 1.6; color: #2b211a; }
+.pv-review figcaption { font-size: 12.5px; color: #7a6b5d; }
+.pv-visit { border-radius: 18px; padding: 24px 20px; background: linear-gradient(160deg, #3b2c21 0%, #2a1f17 100%); color: #faf6f0; }
+.pv-visit h2.pv-light { color: #faf6f0; }
+.pv-line { display: flex; gap: 9px; align-items: flex-start; margin: 0 0 10px; font-size: 15px; line-height: 1.55; color: #e8ddd0; }
+.pv-line svg { flex: 0 0 auto; margin-top: 3px; color: #c9a882; }
+.pv-visit .pv-cta { margin-top: 18px; }
+.pv-foot { background: #2a211b; color: #e3d8cb; padding: 22px 0 26px; font-size: 13px; }
+.pv-foot p { margin: 0 0 4px; }
+.pv-foot-small { font-size: 11.5px; color: #a89a8b; }
+@media (max-width: 639px) {
+    .pv-cards, .pv-team, .pv-reviews { grid-template-columns: 1fr; }
+}
+@media (min-width: 720px) {
+    .pv-hero { padding: 50px 0 54px; }
+    .pv-hero h1 { font-size: 42px; }
+    .pv-sub { font-size: 18px; }
+    .pv-cta { flex-direction: row; }
+    .pv-btn { width: auto; min-width: 220px; }
+    .pv-section { padding: 52px 0; }
+    .pv-cards { grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .pv-team { grid-template-columns: repeat(2, 1fr); }
+    .pv-reviews { grid-template-columns: repeat(2, 1fr); }
+    .pv-visit { padding: 34px 32px; }
+}
+</style></head>
+<body><div class="pv-root">
+<div class="pv-bar">Layout sample with made-up content. Not a real business and not a client page.</div>
+<header class="pv-top"><div class="pv-wrap pv-top-inner"><span class="pv-brand">Sample Interiors Studio</span><a class="pv-top-call" href="tel:+917989110489">Call</a></div></header>
+<section class="pv-hero" style="background:linear-gradient(168deg, #3b2c21 0%, #2a1f17 100%)"><div class="pv-wrap">
+<p class="pv-pill"><span class="pv-stars"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.5 5.1 5.6.8-4 3.9.9 5.6-5-2.7-5 2.7.9-5.6-4-3.9 5.6-.8z"/></svg><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.5 5.1 5.6.8-4 3.9.9 5.6-5-2.7-5 2.7.9-5.6-4-3.9 5.6-.8z"/></svg><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.5 5.1 5.6.8-4 3.9.9 5.6-5-2.7-5 2.7.9-5.6-4-3.9 5.6-.8z"/></svg><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.5 5.1 5.6.8-4 3.9.9 5.6-5-2.7-5 2.7.9-5.6-4-3.9 5.6-.8z"/></svg><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.5 5.1 5.6.8-4 3.9.9 5.6-5-2.7-5 2.7.9-5.6-4-3.9 5.6-.8z"/></svg></span> 4.8 stars, 64 Google reviews</p>
+<h1>Interiors, planned and built</h1><p class="pv-sub">The warm palette suits studios and architects: full-bleed colour, room to breathe, one clear next step.</p>
+<div class="pv-cta"><a class="pv-btn pv-btn-wa" href="https://wa.me/917989110489?text=Hi%2C%20I%20saw%20the%20interiors%20layout%20sample%20on%20your%20site" target="_blank" rel="noreferrer">Message on WhatsApp</a><a class="pv-btn pv-btn-ghost" href="tel:+917989110489">Call +91 79891 10489</a></div>
+</div></section>
+<section class="pv-section"><div class="pv-wrap"><p class="pv-eyebrow">What we do</p><h2>Services</h2><div class="pv-cards"><article class="pv-card"><span class="pv-icon" style="background:#f3e9dd"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11V8.5A2.5 2.5 0 0 1 6.5 6h11A2.5 2.5 0 0 1 20 8.5V11"/><path d="M3 12.5A1.5 1.5 0 0 1 4.5 11h15A1.5 1.5 0 0 1 21 12.5V18H3z"/><path d="M6 18v2M18 18v2"/></svg></span><h3>Full home interiors</h3><p>What the studio actually offers, in its own words.</p></article><article class="pv-card"><span class="pv-icon" style="background:#f3e9dd"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 14.5l10-10 6 6-10 10z"/><path d="M7 11l2 2M10 8l2 2M13 5l2 2"/></svg></span><h3>Design and drawings</h3><p>Each card is one service, short enough to read on a phone.</p></article><article class="pv-card"><span class="pv-icon" style="background:#f3e9dd"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.5a8.5 8.5 0 1 0 0 17c1.4 0 2-1 2-2 0-1.6-1.6-1.7-1.6-3 0-1 .8-1.8 1.8-1.8H16a4.5 4.5 0 0 0 4.5-4.5C20.5 6.4 16.7 3.5 12 3.5z"/><circle cx="8" cy="10" r="1"/><circle cx="12" cy="7.6" r="1"/><circle cx="15.6" cy="9.4" r="1"/></svg></span><h3>Finishes and material</h3><p>No stock photos of other people&#x27;s projects.</p></article></div></div></section>
+<section class="pv-section pv-alt"><div class="pv-wrap"><p class="pv-eyebrow">Who you work with</p><h2>The studio</h2><div class="pv-team"><article class="pv-person"><span class="pv-mono" style="background:#3b2c21">LD</span><div><h3>Lead designer</h3><p>Role and experience from the studio&#x27;s listing</p></div></article><article class="pv-person"><span class="pv-mono" style="background:#3b2c21">PL</span><div><h3>Project lead</h3><p>One card per person, initials instead of photos</p></div></article></div></div></section>
+<section class="pv-section"><div class="pv-wrap"><p class="pv-eyebrow">In their words</p><h2>Client reviews</h2><p style="margin:0;font-size:15.5px;line-height:1.6;color:#5f5348">Your page quotes the reviews already on your Google listing, so nothing on it is made up. That is why this sample leaves them out.</p></div></section>
+<section class="pv-section pv-alt"><div class="pv-wrap"><div class="pv-visit"><h2 class="pv-light">Visit the studio</h2>
+<p class="pv-line"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s6.5-5.6 6.5-10.4A6.5 6.5 0 0 0 5.5 10.6C5.5 15.4 12 21 12 21z"/><circle cx="12" cy="10.4" r="2.4"/></svg> Street and area, from the studio&#x27;s listing</p><p class="pv-line"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.2"/><path d="M12 7.6V12l3 1.8"/></svg> Opening hours as listed on Google, in one line.</p>
+<div class="pv-cta"><a class="pv-btn pv-btn-wa" href="https://wa.me/917989110489?text=Hi%2C%20I%20saw%20the%20interiors%20layout%20sample%20on%20your%20site" target="_blank" rel="noreferrer">Message on WhatsApp</a><a class="pv-btn pv-btn-outline" href="https://www.google.com/maps/place/Sample+Interiors+Studio" target="_blank" rel="noreferrer">Open in Google Maps</a></div>
+</div></div></section>
+<footer class="pv-foot"><div class="pv-wrap"><p>Sample Interiors Studio · layout sample</p><p class="pv-foot-small">Layout sample by Ruthvik Vejju, software engineer.</p></div></footer>
+</div></body></html>
