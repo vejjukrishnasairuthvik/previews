@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ruthvik Vejju — websites for local clinics, studios and shops</title>
+<meta name="description" content="Fast, clean mobile websites for local clinics, studios and shops in Bengaluru. Rs 15,000 for a single page, Rs 25,000 multi-page. Plain HTML and CSS, free hosting.">
+<meta name="theme-color" content="#0d3d33">
+<link rel="icon" href="data:,">
+<style>
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: #f7f6f2; color: #12181c; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; font-size: 16px; line-height: 1.6; }
+.wrap { width: 100%; max-width: 900px; margin: 0 auto; padding: 0 20px; }
+a { color: inherit; }
+h1, h2, h3 { letter-spacing: -0.02em; line-height: 1.15; margin: 0; }
+p { margin: 0; }
+.eyebrow { font-size: 11.5px; letter-spacing: 0.16em; text-transform: uppercase; color: #6f7d78; font-weight: 650; margin: 0 0 10px; }
+
+.top { border-bottom: 1px solid #e3e0d8; background: #ffffff; }
+.top-in { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 20px; }
+.top-name { font-weight: 650; font-size: 15.5px; letter-spacing: -0.01em; }
+.top-name span { font-weight: 400; color: #6f7d78; }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 22px; border-radius: 12px; font-size: 16px; font-weight: 650; text-decoration: none; border: 1px solid transparent; }
+.btn-wa { background: #25d366; color: #06301a; }
+.btn-dark { background: #0d3d33; color: #f3f7f4; }
+.btn-line { border-color: #0d3d33; color: #0d3d33; background: transparent; }
+.btn-sm { min-height: 40px; padding: 0 16px; font-size: 14px; border-radius: 999px; }
+.btn-row { display: flex; flex-direction: column; gap: 10px; margin-top: 24px; }
+
+.hero { padding: 48px 0 40px; }
+.hero h1 { font-size: 32px; font-weight: 650; max-width: 22em; }
+.hero .sub { margin-top: 16px; font-size: 17px; color: #3d4a46; max-width: 34em; }
+.hero .fine { margin-top: 14px; font-size: 13.5px; color: #6f7d78; }
+
+section { padding: 40px 0; }
+.sect-white { background: #ffffff; border-top: 1px solid #e3e0d8; border-bottom: 1px solid #e3e0d8; }
+.sect-white + .sect-white { border-top: 0; }
+h2 { font-size: 23px; font-weight: 650; margin-bottom: 8px; }
+.lead { color: #3d4a46; max-width: 40em; margin-bottom: 22px; }
+
+.grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+.card { background: #ffffff; border: 1px solid #e3e0d8; border-radius: 16px; padding: 20px; }
+.card h3 { font-size: 16.5px; font-weight: 650; margin-bottom: 6px; }
+.card p { font-size: 15px; color: #55635f; }
+.num { display: inline-flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 50%; background: #eaf4ee; color: #0d3d33; font-weight: 650; font-size: 14px; margin-bottom: 12px; }
+
+.price { display: grid; grid-template-columns: 1fr; gap: 14px; }
+.plan { background: #ffffff; border: 1px solid #e3e0d8; border-radius: 18px; padding: 24px 20px; }
+.plan-main { border: 2px solid #0d3d33; }
+.plan h3 { font-size: 15px; text-transform: uppercase; letter-spacing: 0.12em; color: #6f7d78; font-weight: 650; }
+.amount { font-size: 34px; font-weight: 650; letter-spacing: -0.03em; margin: 6px 0 10px; }
+.amount small { font-size: 14px; font-weight: 400; color: #6f7d78; letter-spacing: 0; }
+.plan p { font-size: 15px; color: #55635f; }
+ul { list-style: none; margin: 16px 0 0; padding: 0; }
+li { position: relative; padding-left: 26px; font-size: 15px; margin-bottom: 8px; color: #2b3634; }
+li::before { content: "✓"; position: absolute; left: 0; top: 0; color: #0d7a4f; font-weight: 700; }
+li.no::before { content: "–"; color: #a8462f; }
+.note { margin-top: 16px; font-size: 14px; color: #6f7d78; }
+
+.cols { display: grid; grid-template-columns: 1fr; gap: 12px; margin-top: 18px; }
+.scope { background: #ffffff; border: 1px solid #e3e0d8; border-radius: 16px; padding: 20px; }
+.scope h3 { font-size: 13px; text-transform: uppercase; letter-spacing: 0.12em; color: #6f7d78; margin-bottom: 12px; }
+.scope li:last-child { margin-bottom: 0; }
+
+.steps { display: grid; grid-template-columns: 1fr; gap: 12px; }
+.step { background: #ffffff; border: 1px solid #e3e0d8; border-radius: 16px; padding: 20px; }
+.step h3 { font-size: 16.5px; margin: 10px 0 6px; }
+.step p { font-size: 15px; color: #55635f; }
+
+.samples { display: grid; grid-template-columns: 1fr; gap: 12px; }
+.sample { display: block; text-decoration: none; background: #ffffff; border: 1px solid #e3e0d8; border-radius: 16px; padding: 18px; }
+.sample:hover, .sample:focus { border-color: #0d3d33; }
+.chip { display: block; height: 44px; border-radius: 10px; margin-bottom: 12px; }
+.chip-a { background: linear-gradient(150deg, #0d3d33, #0a2f28); }
+.chip-b { background: linear-gradient(150deg, #3b2c21, #2a1f17); }
+.chip-c { background: linear-gradient(150deg, #4a2338, #33182a); }
+.sample h3 { font-size: 16px; }
+.sample p { font-size: 14.5px; color: #6f7d78; margin-top: 4px; }
+
+.contact { background: #0d3d33; color: #f3f7f4; }
+.contact h2 { color: #f3f7f4; }
+.contact p { color: #cfe0d8; max-width: 34em; margin-top: 10px; }
+.contact .btn-line { border-color: rgba(255,255,255,0.5); color: #f3f7f4; }
+
+footer { background: #10241f; color: #cfdcd5; padding: 26px 0 30px; font-size: 13.5px; }
+footer p + p { margin-top: 4px; font-size: 12px; color: #93a79d; }
+
+@media (min-width: 640px) {
+  .grid { grid-template-columns: repeat(2, 1fr); }
+  .samples { grid-template-columns: repeat(3, 1fr); }
+  .steps { grid-template-columns: repeat(3, 1fr); }
+  .cols { grid-template-columns: repeat(2, 1fr); }
+  .btn-row { flex-direction: row; flex-wrap: wrap; }
+}
+@media (min-width: 760px) {
+  .hero { padding: 68px 0 56px; }
+  .hero h1 { font-size: 44px; }
+  .hero .sub { font-size: 18px; }
+  h2 { font-size: 26px; }
+  section { padding: 56px 0; }
+  .price { grid-template-columns: repeat(2, 1fr); gap: 18px; }
+  .amount { font-size: 40px; }
+}
+</style>
+</head>
+<body>
+
+<div class="top">
+  <div class="wrap top-in">
+    <div class="top-name">Ruthvik Vejju <span>· Bengaluru</span></div>
+    <a class="btn btn-wa btn-sm" href="https://wa.me/917989110489?text=Hi%2C%20I%20saw%20your%20site%20and%20want%20a%20page%20for%20my%20business" target="_blank" rel="noreferrer">WhatsApp</a>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="hero">
+    <p class="eyebrow">Software engineer · Bengaluru</p>
+    <h1>A fast, clean website for your clinic, studio or shop.</h1>
+    <p class="sub">One page built around what you actually do: your services, your hours, your reviews, and a call or WhatsApp button that is always a thumb away. Plain HTML and CSS, so it opens in a second on a phone and never needs a monthly plan.</p>
+    <div class="btn-row">
+      <a class="btn btn-wa" href="https://wa.me/917989110489?text=Hi%2C%20I%20saw%20your%20site%20and%20want%20a%20page%20for%20my%20business" target="_blank" rel="noreferrer">Message me on WhatsApp</a>
+      <a class="btn btn-line" href="tel:+917989110489">Call +91 79891 10489</a>
+    </div>
+    <p class="fine">Prices below are fixed, not a starting point. I work in Bengaluru and nearby.</p>
+  </div>
+</div>
+
+<section class="sect-white">
+  <div class="wrap">
+    <p class="eyebrow">What you get</p>
+    <h2>Small page, done properly</h2>
+    <p class="lead">No page builder, no template licence, nothing to log into. One file that a phone can open quickly, even on a weak connection.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Loads in a second</h3>
+        <p>No frameworks, no plugins, no app to install. The whole page is one small file, so it opens on a slow connection and an old phone.</p>
+      </div>
+      <div class="card">
+        <h3>One tap to reach you</h3>
+        <p>Call and WhatsApp buttons in the top bar and again at the bottom, at every screen size. The message opens with your name already in it.</p>
+      </div>
+      <div class="card">
+        <h3>Built from your own listing</h3>
+        <p>Services, hours, address and reviews come from your Google listing and your own reviews. Nothing on the page is invented, and you approve the words before it goes live.</p>
+      </div>
+      <div class="card">
+        <h3>Free to keep online</h3>
+        <p>The site is hosted free. A domain is optional, costs about ₹1,000 a year, and stays registered in your name, paid by you.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sect-white">
+  <div class="wrap">
+    <p class="eyebrow">Price</p>
+    <h2>Two options</h2>
+    <p class="lead">Both include the same design work and the same care on a phone. The only difference is how much there is to say.</p>
+    <div class="price">
+      <div class="plan plan-main">
+        <h3>Single page</h3>
+        <div class="amount">₹15,000 <small>one time</small></div>
+        <p>One page covering what you do, who you are, your hours, a map link and how to reach you. Right for a clinic, a salon or a single-counter shop.</p>
+        <ul>
+          <li>Call and WhatsApp buttons</li>
+          <li>Services and reviews from your listing</li>
+          <li>Hours, address and map link</li>
+          <li>One revision round</li>
+          <li>Live in 2 to 4 days</li>
+        </ul>
+      </div>
+      <div class="plan">
+        <h3>Multi-page</h3>
+        <div class="amount">₹25,000 <small>one time</small></div>
+        <p>The same standard across as many pages as the work needs. We agree the list of pages in writing before I start, so there are no surprises later.</p>
+        <ul>
+          <li>Everything in the single page</li>
+          <li>A page per service, if that suits you</li>
+          <li>One design across every page</li>
+          <li>One revision round</li>
+          <li>Live in 2 to 4 days</li>
+        </ul>
+      </div>
+    </div>
+    <p class="note">Hosting is free. A domain is optional: about ₹1,000 a year, paid by you directly to the registrar, registered in your name.</p>
+  </div>
+</section>
+
+<section class="sect-white">
+  <div class="wrap">
+    <p class="eyebrow">No surprises</p>
+    <h2>What is in, and what is not</h2>
+    <p class="lead">Better to know this before you pay than after.</p>
+    <div class="cols">
+      <div class="scope">
+        <h3>Included</h3>
+        <ul>
+          <li>Delivery in 2 to 4 days</li>
+          <li>One revision round</li>
+          <li>50% advance, 50% on launch</li>
+          <li>Free static hosting</li>
+          <li>A domain in your name, if you want one</li>
+        </ul>
+      </div>
+      <div class="scope">
+        <h3>Not included</h3>
+        <ul>
+          <li class="no">Logins or customer accounts</li>
+          <li class="no">A custom backend portal or dashboard</li>
+          <li class="no">Anything that needs a database</li>
+        </ul>
+      </div>
+    </div>
+    <p class="note">If you need one of those, I will say so at the start and point you to someone who builds it, rather than discovering it halfway through.</p>
+  </div>
+</section>
+
+<section class="sect-white">
+  <div class="wrap">
+    <p class="eyebrow">How it works</p>
+    <h2>Three steps</h2>
+    <div class="steps">
+      <div class="step">
+        <span class="num">1</span>
+        <h3>Send me your listing</h3>
+        <p>WhatsApp me your Google listing. I read what you do and reply with a fixed price and a date.</p>
+      </div>
+      <div class="step">
+        <span class="num">2</span>
+        <h3>See it on day 2 to 4</h3>
+        <p>I send a private link. You open it on your own phone and tell me what to change, once.</p>
+      </div>
+      <div class="step">
+        <span class="num">3</span>
+        <h3>Pay the balance, then it goes live</h3>
+        <p>Half was paid to start. The rest is due on launch, after you have seen the page.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sect-white">
+  <div class="wrap">
+    <p class="eyebrow">What it looks like</p>
+    <h2>Three layouts</h2>
+    <p class="lead">One for each kind of business. These are samples with made-up content, not client work.</p>
+    <div class="samples">
+      <a class="sample" href="/previews/demo/clinic/">
+        <span class="chip chip-a"></span>
+        <h3>Clinic and healthcare</h3>
+        <p>Calm green, services and team first.</p>
+      </a>
+      <a class="sample" href="/previews/demo/interiors/">
+        <span class="chip chip-b"></span>
+        <h3>Interiors and architecture</h3>
+        <p>Warm brown, room for the work.</p>
+      </a>
+      <a class="sample" href="/previews/demo/boutique/">
+        <span class="chip chip-c"></span>
+        <h3>Boutique and retail</h3>
+        <p>Quiet plum, collections up front.</p>
+      </a>
+    </div>
+    <p class="note">Client pages are not listed here. Each business gets its own private link, so nobody can browse another business's preview.</p>
+  </div>
+</section>
+
+<section class="contact">
+  <div class="wrap">
+    <h2>Tell me what you do.</h2>
+    <p>Message me on WhatsApp with your listing, and I will tell you what your page would cost and when it would be ready.</p>
+    <div class="btn-row">
+      <a class="btn btn-wa" href="https://wa.me/917989110489?text=Hi%2C%20I%20saw%20your%20site%20and%20want%20a%20page%20for%20my%20business" target="_blank" rel="noreferrer">Message me on WhatsApp</a>
+      <a class="btn btn-line" href="tel:+917989110489">Call +91 79891 10489</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p>Ruthvik Vejju · Bengaluru · +91 79891 10489</p>
+    <p>Plain HTML and CSS. No frameworks, no build step, no monthly plan.</p>
+  </div>
+</footer>
+
+</body>
+</html>
