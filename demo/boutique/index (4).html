@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover">
+<title>Sample Boutique</title>
+<style>*, *::before, *::after { box-sizing: border-box; }
+html, body, #root { margin: 0; padding: 0; }
+body { background: #faf6f7; -webkit-text-size-adjust: 100%; }
+.pv-root { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: #241a20; font-size: 16px; line-height: 1.6; }
+.pv-wrap { width: 100%; max-width: 760px; margin: 0 auto; padding: 0 18px; }
+.pv-bar { background: #2e1c27; color: #f2e6ec; font-size: 11.5px; line-height: 1.4; padding: 8px 14px; text-align: center; }
+.pv-top { background: #ffffff; border-bottom: 1px solid #ecdfe5; }
+.pv-top-inner { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 11px 18px; }
+.pv-brand { font-size: 15.5px; font-weight: 650; color: #2e1c27; letter-spacing: -0.01em; line-height: 1.25; }
+.pv-top-call { flex: 0 0 auto; font-size: 14px; font-weight: 650; color: #2e1c27; text-decoration: none; border: 1px solid #2e1c27; border-radius: 999px; padding: 8px 16px; min-height: 38px; display: inline-flex; align-items: center; }
+.pv-hero { color: #fdf6f9; padding: 26px 0 30px; }
+.pv-pill { display: inline-flex; align-items: center; gap: 7px; background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.18); border-radius: 999px; padding: 6px 12px; font-size: 13px; margin: 0 0 16px; color: #e9f1ec; }
+.pv-stars { display: inline-flex; gap: 2px; color: #d9a24a; }
+.pv-hero h1 { margin: 0 0 10px; font-size: 29px; line-height: 1.15; font-weight: 650; letter-spacing: -0.02em; }
+.pv-sub { margin: 0 0 20px; font-size: 16px; line-height: 1.55; color: #f0e2e9; max-width: 32em; }
+.pv-cta { display: flex; flex-direction: column; gap: 10px; }
+.pv-btn { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 54px; padding: 0 18px; border-radius: 12px; font-size: 16px; font-weight: 650; text-decoration: none; }
+.pv-btn-wa { background: #25d366; color: #06301a; }
+.pv-btn-ghost { background: rgba(255,255,255,0.08); color: #fdf6f9; border: 1px solid rgba(255,255,255,0.35); }
+.pv-btn-outline { background: transparent; color: #fdf6f9; border: 1px solid rgba(255,255,255,0.45); }
+.pv-section { padding: 32px 0; background: #ffffff; }
+.pv-alt { background: #f7edf1; }
+.pv-eyebrow { margin: 0 0 4px; font-size: 11.5px; letter-spacing: 0.14em; text-transform: uppercase; color: #8f7484; font-weight: 600; }
+.pv-section h2 { margin: 0 0 16px; font-size: 22px; line-height: 1.25; font-weight: 650; letter-spacing: -0.01em; color: #2e1c27; }
+.pv-cards, .pv-team, .pv-reviews { display: grid; grid-template-columns: 1fr; gap: 12px; }
+.pv-card { background: #ffffff; border: 1px solid #ecdfe5; border-radius: 16px; padding: 18px; }
+.pv-icon { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 12px; color: #2e1c27; margin-bottom: 12px; }
+.pv-card h3 { margin: 0 0 6px; font-size: 16.5px; font-weight: 650; line-height: 1.3; }
+.pv-card p { margin: 0; font-size: 15px; line-height: 1.5; color: #5f4f58; }
+.pv-person { display: flex; align-items: center; gap: 14px; background: #ffffff; border: 1px solid #ecdfe5; border-radius: 16px; padding: 16px; }
+.pv-mono { flex: 0 0 auto; width: 46px; height: 46px; border-radius: 50%; color: #fdf6f9; display: inline-flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 650; letter-spacing: 0.04em; }
+.pv-person h3 { margin: 0 0 2px; font-size: 16px; font-weight: 650; }
+.pv-person p { margin: 0; font-size: 14.5px; color: #6a5a63; }
+.pv-review { margin: 0; background: #fdf8fa; border: 1px solid #ecdfe5; border-radius: 16px; padding: 18px; }
+.pv-stars-lg { margin-bottom: 10px; }
+.pv-review blockquote { margin: 0 0 10px; font-size: 15.5px; line-height: 1.6; color: #2b1f26; }
+.pv-review figcaption { font-size: 12.5px; color: #7d6a75; }
+.pv-visit { border-radius: 18px; padding: 24px 20px; background: linear-gradient(160deg, #4a2338 0%, #33182a 100%); color: #fdf6f9; }
+.pv-visit h2.pv-light { color: #fdf6f9; }
+.pv-line { display: flex; gap: 9px; align-items: flex-start; margin: 0 0 10px; font-size: 15px; line-height: 1.55; color: #f0e2e9; }
+.pv-line svg { flex: 0 0 auto; margin-top: 3px; color: #d7a8bf; }
+.pv-visit .pv-cta { margin-top: 18px; }
+.pv-foot { background: #2e1c27; color: #ecdfe6; padding: 22px 0 26px; font-size: 13px; }
+.pv-foot p { margin: 0 0 4px; }
+.pv-foot-small { font-size: 11.5px; color: #b39dab; }
+@media (max-width: 639px) {
+    .pv-cards, .pv-team, .pv-reviews { grid-template-columns: 1fr; }
+}
+@media (min-width: 720px) {
+    .pv-hero { padding: 50px 0 54px; }
+    .pv-hero h1 { font-size: 42px; }
+    .pv-sub { font-size: 18px; }
+    .pv-cta { flex-direction: row; }
+    .pv-btn { width: auto; min-width: 220px; }
+    .pv-section { padding: 52px 0; }
+    .pv-cards { grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .pv-team { grid-template-columns: repeat(2, 1fr); }
+    .pv-reviews { grid-template-columns: repeat(2, 1fr); }
+    .pv-visit { padding: 34px 32px; }
+}
+</style></head>
+<body><div class="pv-root">
+<div class="pv-bar">Layout sample with made-up content. Not a real business and not a client page.</div>
+<header class="pv-top"><div class="pv-wrap pv-top-inner"><span class="pv-brand">Sample Boutique</span><a class="pv-top-call" href="tel:+917989110489">Call</a></div></header>
+<section class="pv-hero" style="background:linear-gradient(168deg, #4a2338 0%, #33182a 100%)"><div class="pv-wrap">
+<p class="pv-pill"><span class="pv-stars"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.5 5.1 5.6.8-4 3.9.9 5.6-5-2.7-5 2.7.9-5.6-4-3.9 5.6-.8z"/></svg><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.5 5.1 5.6.8-4 3.9.9 5.6-5-2.7-5 2.7.9-5.6-4-3.9 5.6-.8z"/></svg><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.5 5.1 5.6.8-4 3.9.9 5.6-5-2.7-5 2.7.9-5.6-4-3.9 5.6-.8z"/></svg><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.5 5.1 5.6.8-4 3.9.9 5.6-5-2.7-5 2.7.9-5.6-4-3.9 5.6-.8z"/></svg><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.5 5.1 5.6.8-4 3.9.9 5.6-5-2.7-5 2.7.9-5.6-4-3.9 5.6-.8z"/></svg></span> 4.7 stars, 48 Google reviews</p>
+<h1>Bridal and occasion wear</h1><p class="pv-sub">The plum palette suits boutiques and salons: quiet colour, large type, and a message button where a thumb rests.</p>
+<div class="pv-cta"><a class="pv-btn pv-btn-wa" href="https://wa.me/917989110489?text=Hi%2C%20I%20saw%20the%20boutique%20layout%20sample%20on%20your%20site" target="_blank" rel="noreferrer">Message on WhatsApp</a><a class="pv-btn pv-btn-ghost" href="tel:+917989110489">Call +91 79891 10489</a></div>
+</div></section>
+<section class="pv-section"><div class="pv-wrap"><p class="pv-eyebrow">What we offer</p><h2>Collections</h2><div class="pv-cards"><article class="pv-card"><span class="pv-icon" style="background:#f7e7ef"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7.5a2 2 0 1 1 2-2"/><path d="M12 7.5V9L3.5 15.5a1.5 1.5 0 0 0 .9 2.7h15.2a1.5 1.5 0 0 0 .9-2.7L12 9z"/></svg></span><h3>Bridal wear</h3><p>One card per collection, named the way the shop names it.</p></article><article class="pv-card"><span class="pv-icon" style="background:#f7e7ef"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="7" cy="17" r="2.5"/><circle cx="17" cy="17" r="2.5"/><path d="M8.8 15.2L18 4M15.2 15.2L6 4"/></svg></span><h3>Alterations</h3><p>Services listed from the shop&#x27;s own listing, nothing added.</p></article><article class="pv-card"><span class="pv-icon" style="background:#f7e7ef"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 3.5l1.7 4.3 4.3 1.7-4.3 1.7L11 15.5 9.3 11.2 5 9.5l4.3-1.7z"/><path d="M17.5 14.5l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></svg></span><h3>Occasion wear</h3><p>Short lines, so the page loads fast on a phone.</p></article></div></div></section>
+<section class="pv-section pv-alt"><div class="pv-wrap"><p class="pv-eyebrow">Who you meet</p><h2>The shop</h2><div class="pv-team"><article class="pv-person"><span class="pv-mono" style="background:#4a2338">O</span><div><h3>Owner</h3><p>Role from the shop&#x27;s listing</p></div></article><article class="pv-person"><span class="pv-mono" style="background:#4a2338">HS</span><div><h3>Head stylist</h3><p>Initials instead of photos of real staff</p></div></article></div></div></section>
+<section class="pv-section"><div class="pv-wrap"><p class="pv-eyebrow">In their words</p><h2>Customer reviews</h2><p style="margin:0;font-size:15.5px;line-height:1.6;color:#5f4f58">Your page quotes the reviews already on your Google listing, so nothing on it is made up. That is why this sample leaves them out.</p></div></section>
+<section class="pv-section pv-alt"><div class="pv-wrap"><div class="pv-visit"><h2 class="pv-light">Visit the shop</h2>
+<p class="pv-line"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s6.5-5.6 6.5-10.4A6.5 6.5 0 0 0 5.5 10.6C5.5 15.4 12 21 12 21z"/><circle cx="12" cy="10.4" r="2.4"/></svg> Street and area, from the shop&#x27;s listing</p><p class="pv-line"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.2"/><path d="M12 7.6V12l3 1.8"/></svg> Opening hours as listed on Google, in one line.</p>
+<div class="pv-cta"><a class="pv-btn pv-btn-wa" href="https://wa.me/917989110489?text=Hi%2C%20I%20saw%20the%20boutique%20layout%20sample%20on%20your%20site" target="_blank" rel="noreferrer">Message on WhatsApp</a><a class="pv-btn pv-btn-outline" href="https://www.google.com/maps/place/Sample+Boutique" target="_blank" rel="noreferrer">Open in Google Maps</a></div>
+</div></div></section>
+<footer class="pv-foot"><div class="pv-wrap"><p>Sample Boutique · layout sample</p><p class="pv-foot-small">Layout sample by Ruthvik Vejju, software engineer.</p></div></footer>
+</div></body></html>
