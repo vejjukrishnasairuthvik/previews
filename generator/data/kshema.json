@@ -1,0 +1,74 @@
+{
+  "slug": "kshema",
+  "theme": "healthcare",
+  "business": {
+    "name": "Kshema Specialists Clinic",
+    "phone": "+916366625821",
+    "phone_display": "+91 63666 25821",
+    "whatsapp_message": "Hi, I would like to book an appointment at Kshema Specialists Clinic",
+    "prepared": "18 December 2026",
+    "area": "Banashankari, Bengaluru",
+    "footer_note": "Preview homepage by Ruthvik Vejju, software engineer."
+  },
+  "hero": {
+    "rating": "4.9",
+    "review_count": 106,
+    "rating_label": "Google reviews",
+    "headline": "Multi-speciality and children's dental care",
+    "sub": "Dental care for the whole family on 80 Feet Road in Banashankari, with a separate clinic for children."
+  },
+  "services": {
+    "eyebrow": "What we offer",
+    "title": "Our services",
+    "items": [
+      {
+        "icon": "tooth",
+        "title": "Multi-speciality dental care",
+        "body": "Treatment across dental specialities, in one clinic."
+      },
+      {
+        "icon": "child",
+        "title": "Children's dentistry",
+        "body": "A dedicated children's clinic, so young patients are seen in their own space."
+      },
+      {
+        "icon": "heart",
+        "title": "Nervous patients",
+        "body": "Time to explain X-rays and options before treatment begins."
+      }
+    ]
+  },
+  "team": {
+    "eyebrow": "Meet the team",
+    "title": "Our specialists",
+    "items": [
+      {
+        "name": "Dr. Deepak",
+        "note": "Thorough explanations and comfortable care"
+      },
+      {
+        "name": "Dr. Sanchitha",
+        "note": "Gentle care for children"
+      }
+    ]
+  },
+  "reviews": {
+    "eyebrow": "In their words",
+    "title": "Patient reviews",
+    "source_label": "Google review",
+    "items": [
+      {
+        "text": "I've always been nervous about dentists, but Dr Deepak made it such a comfortable experience. The doctor took time to explain my X-rays and treatment options. My daughter also had cavities which was treated by Dr Sanchitha with utmost care."
+      },
+      {
+        "text": "Dr. Deepak of Kshema Specialists clinic is a very thorough, highly skilled doctor with the bonus of a very friendly attitude. I am extremely happy with my experience at this clinic."
+      }
+    ]
+  },
+  "visit": {
+    "title": "Visit us",
+    "address": "138, 80 Feet Road, Banashankari, Bengaluru",
+    "hours": "Mon to Sat, 10 am to 2 pm and 4 to 9:30 pm. Closed Sunday.",
+    "maps_url": "https://www.google.com/maps/place/Kshema+Specialists+Clinic"
+  }
+}

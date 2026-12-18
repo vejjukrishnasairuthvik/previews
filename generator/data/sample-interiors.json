@@ -1,0 +1,70 @@
+{
+  "slug": "sample-interiors",
+  "path": "demo/interiors",
+  "theme": "interiors",
+  "business": {
+    "name": "Sample Interiors Studio",
+    "phone": "+917989110489",
+    "phone_display": "+91 79891 10489",
+    "whatsapp_message": "Hi, I saw the interiors layout sample on your site",
+    "prepared": "19 December 2026",
+    "area": "layout sample",
+    "footer_note": "Layout sample by Ruthvik Vejju, software engineer.",
+    "bar_note": "Layout sample with made-up content. Not a real business and not a client page."
+  },
+  "hero": {
+    "rating": "4.8",
+    "review_count": 64,
+    "rating_label": "Google reviews",
+    "headline": "Interiors, planned and built",
+    "sub": "The warm palette suits studios and architects: full-bleed colour, room to breathe, one clear next step."
+  },
+  "services": {
+    "eyebrow": "What we do",
+    "title": "Services",
+    "items": [
+      {
+        "icon": "sofa",
+        "title": "Full home interiors",
+        "body": "What the studio actually offers, in its own words."
+      },
+      {
+        "icon": "ruler",
+        "title": "Design and drawings",
+        "body": "Each card is one service, short enough to read on a phone."
+      },
+      {
+        "icon": "palette",
+        "title": "Finishes and material",
+        "body": "No stock photos of other people's projects."
+      }
+    ]
+  },
+  "team": {
+    "eyebrow": "Who you work with",
+    "title": "The studio",
+    "items": [
+      {
+        "name": "Lead designer",
+        "note": "Role and experience from the studio's listing"
+      },
+      {
+        "name": "Project lead",
+        "note": "One card per person, initials instead of photos"
+      }
+    ]
+  },
+  "reviews": {
+    "eyebrow": "In their words",
+    "title": "Client reviews",
+    "source_label": "Google review",
+    "items": [],
+    "note": "Your page quotes the reviews already on your Google listing, so nothing on it is made up. That is why this sample leaves them out."
+  },
+  "visit": {
+    "title": "Visit the studio",
+    "address": "Street and area, from the studio's listing",
+    "hours": "Opening hours as listed on Google, in one line.",
+    "maps_url": "https://www.google.com/maps/place/Sample+Interiors+Studio"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "sample-clinic",
+  "path": "demo/clinic",
+  "theme": "healthcare",
+  "business": {
+    "name": "Sample Dental Studio",
+    "phone": "+917989110489",
+    "phone_display": "+91 79891 10489",
+    "whatsapp_message": "Hi, I saw the clinic layout sample on your site",
+    "prepared": "19 December 2026",
+    "area": "layout sample",
+    "footer_note": "Layout sample by Ruthvik Vejju, software engineer.",
+    "bar_note": "Layout sample with made-up content. Not a real business and not a client page."
+  },
+  "hero": {
+    "rating": "4.9",
+    "review_count": 96,
+    "rating_label": "Google reviews",
+    "headline": "Dental care close to home",
+    "sub": "A one-page layout for a neighbourhood clinic: services, the team, and one tap to call or message."
+  },
+  "services": {
+    "eyebrow": "What we offer",
+    "title": "Our services",
+    "items": [
+      {
+        "icon": "tooth",
+        "title": "General dentistry",
+        "body": "Each service here is written from the clinic's own listing and reviews."
+      },
+      {
+        "icon": "child",
+        "title": "Children's dentistry",
+        "body": "Short, plain descriptions, so a patient knows what a visit covers."
+      },
+      {
+        "icon": "heart",
+        "title": "Nervous patients",
+        "body": "Copy comes from what patients already say in their reviews."
+      }
+    ]
+  },
+  "team": {
+    "eyebrow": "Meet the team",
+    "title": "The team",
+    "items": [
+      {
+        "name": "Lead dentist",
+        "note": "Name and role taken from the clinic's own listing"
+      },
+      {
+        "name": "Associate dentist",
+        "note": "One card per person, no photos of real staff"
+      }
+    ]
+  },
+  "reviews": {
+    "eyebrow": "In their words",
+    "title": "Patient reviews",
+    "source_label": "Google review",
+    "items": [],
+    "note": "Your page quotes the reviews already on your Google listing, so nothing on it is made up. That is why this sample leaves them out."
+  },
+  "visit": {
+    "title": "Visit us",
+    "address": "Street and area, from the clinic's listing",
+    "hours": "Opening hours as listed on Google, in one line.",
+    "maps_url": "https://www.google.com/maps/place/Sample+Dental+Studio"
+  }
+}

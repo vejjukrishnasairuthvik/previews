@@ -1,0 +1,70 @@
+{
+  "slug": "sample-boutique",
+  "path": "demo/boutique",
+  "theme": "boutique",
+  "business": {
+    "name": "Sample Boutique",
+    "phone": "+917989110489",
+    "phone_display": "+91 79891 10489",
+    "whatsapp_message": "Hi, I saw the boutique layout sample on your site",
+    "prepared": "19 December 2026",
+    "area": "layout sample",
+    "footer_note": "Layout sample by Ruthvik Vejju, software engineer.",
+    "bar_note": "Layout sample with made-up content. Not a real business and not a client page."
+  },
+  "hero": {
+    "rating": "4.7",
+    "review_count": 48,
+    "rating_label": "Google reviews",
+    "headline": "Bridal and occasion wear",
+    "sub": "The plum palette suits boutiques and salons: quiet colour, large type, and a message button where a thumb rests."
+  },
+  "services": {
+    "eyebrow": "What we offer",
+    "title": "Collections",
+    "items": [
+      {
+        "icon": "hanger",
+        "title": "Bridal wear",
+        "body": "One card per collection, named the way the shop names it."
+      },
+      {
+        "icon": "scissors",
+        "title": "Alterations",
+        "body": "Services listed from the shop's own listing, nothing added."
+      },
+      {
+        "icon": "sparkle",
+        "title": "Occasion wear",
+        "body": "Short lines, so the page loads fast on a phone."
+      }
+    ]
+  },
+  "team": {
+    "eyebrow": "Who you meet",
+    "title": "The shop",
+    "items": [
+      {
+        "name": "Owner",
+        "note": "Role from the shop's listing"
+      },
+      {
+        "name": "Head stylist",
+        "note": "Initials instead of photos of real staff"
+      }
+    ]
+  },
+  "reviews": {
+    "eyebrow": "In their words",
+    "title": "Customer reviews",
+    "source_label": "Google review",
+    "items": [],
+    "note": "Your page quotes the reviews already on your Google listing, so nothing on it is made up. That is why this sample leaves them out."
+  },
+  "visit": {
+    "title": "Visit the shop",
+    "address": "Street and area, from the shop's listing",
+    "hours": "Opening hours as listed on Google, in one line.",
+    "maps_url": "https://www.google.com/maps/place/Sample+Boutique"
+  }
+}
