@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, viewport-fit=cover">
+<title>Harika Motor Driving School</title>
+<style>*, *::before, *::after { box-sizing: border-box; }
+html, body, #root { margin: 0; padding: 0; }
+body { background: #f6f5f2; -webkit-text-size-adjust: 100%; }
+.pv-root { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; color: #12211d; font-size: 16px; line-height: 1.6; }
+.pv-wrap { width: 100%; max-width: 760px; margin: 0 auto; padding: 0 18px; }
+.pv-bar { background: #10241f; color: #e7efe9; font-size: 11.5px; line-height: 1.4; padding: 8px 14px; text-align: center; }
+.pv-top { background: #ffffff; border-bottom: 1px solid #e6e3da; }
+.pv-top-inner { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 11px 18px; }
+.pv-brand { font-size: 15.5px; font-weight: 650; color: #10241f; letter-spacing: -0.01em; line-height: 1.25; }
+.pv-top-call { flex: 0 0 auto; font-size: 14px; font-weight: 650; color: #10241f; text-decoration: none; border: 1px solid #10241f; border-radius: 999px; padding: 8px 16px; min-height: 38px; display: inline-flex; align-items: center; }
+.pv-hero { color: #f3f7f4; padding: 26px 0 30px; }
+.pv-pill { display: inline-flex; align-items: center; gap: 7px; background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.18); border-radius: 999px; padding: 6px 12px; font-size: 13px; margin: 0 0 16px; color: #e9f1ec; }
+.pv-stars { display: inline-flex; gap: 2px; color: #f0c14b; }
+.pv-hero h1 { margin: 0 0 10px; font-size: 29px; line-height: 1.15; font-weight: 650; letter-spacing: -0.02em; }
+.pv-sub { margin: 0 0 20px; font-size: 16px; line-height: 1.55; color: #dbe8e0; max-width: 32em; }
+.pv-cta { display: flex; flex-direction: column; gap: 10px; }
+.pv-btn { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 54px; padding: 0 18px; border-radius: 12px; font-size: 16px; font-weight: 650; text-decoration: none; }
+.pv-btn-wa { background: #25d366; color: #06301a; }
+.pv-btn-ghost { background: rgba(255,255,255,0.08); color: #f3f7f4; border: 1px solid rgba(255,255,255,0.35); }
+.pv-btn-outline { background: transparent; color: #f3f7f4; border: 1px solid rgba(255,255,255,0.45); }
+.pv-section { padding: 32px 0; background: #ffffff; }
+.pv-alt { background: #f1efe9; }
+.pv-eyebrow { margin: 0 0 4px; font-size: 11.5px; letter-spacing: 0.14em; text-transform: uppercase; color: #7a8a83; font-weight: 600; }
+.pv-section h2 { margin: 0 0 16px; font-size: 22px; line-height: 1.25; font-weight: 650; letter-spacing: -0.01em; color: #10241f; }
+.pv-cards, .pv-team, .pv-reviews { display: grid; grid-template-columns: 1fr; gap: 12px; }
+.pv-card { background: #ffffff; border: 1px solid #e6e3da; border-radius: 16px; padding: 18px; }
+.pv-icon { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 12px; color: #10241f; margin-bottom: 12px; }
+.pv-card h3 { margin: 0 0 6px; font-size: 16.5px; font-weight: 650; line-height: 1.3; }
+.pv-card p { margin: 0; font-size: 15px; line-height: 1.5; color: #55655f; }
+.pv-person { display: flex; align-items: center; gap: 14px; background: #ffffff; border: 1px solid #e6e3da; border-radius: 16px; padding: 16px; }
+.pv-mono { flex: 0 0 auto; width: 46px; height: 46px; border-radius: 50%; color: #f3f7f4; display: inline-flex; align-items: center; justify-content: center; font-size: 15px; font-weight: 650; letter-spacing: 0.04em; }
+.pv-person h3 { margin: 0 0 2px; font-size: 16px; font-weight: 650; }
+.pv-person p { margin: 0; font-size: 14.5px; color: #5d6d67; }
+.pv-review { margin: 0; background: #fbfaf7; border: 1px solid #e6e3da; border-radius: 16px; padding: 18px; }
+.pv-stars-lg { margin-bottom: 10px; }
+.pv-review blockquote { margin: 0 0 10px; font-size: 15.5px; line-height: 1.6; color: #1e2f2a; }
+.pv-review figcaption { font-size: 12.5px; color: #6b7a74; }
+.pv-visit { border-radius: 18px; padding: 24px 20px; background: linear-gradient(160deg, #0d3d33 0%, #0a2f28 100%); color: #f3f7f4; }
+.pv-visit h2.pv-light { color: #f3f7f4; }
+.pv-line { display: flex; gap: 9px; align-items: flex-start; margin: 0 0 10px; font-size: 15px; line-height: 1.55; color: #dbe9e1; }
+.pv-line svg { flex: 0 0 auto; margin-top: 3px; color: #8fc3a8; }
+.pv-visit .pv-cta { margin-top: 18px; }
+.pv-foot { background: #10241f; color: #cfdcd5; padding: 22px 0 26px; font-size: 13px; }
+.pv-foot p { margin: 0 0 4px; }
+.pv-foot-small { font-size: 11.5px; color: #93a79d; }
+@media (max-width: 639px) {
+    .pv-cards, .pv-team, .pv-reviews { grid-template-columns: 1fr; }
+}
+@media (min-width: 720px) {
+    .pv-hero { padding: 50px 0 54px; }
+    .pv-hero h1 { font-size: 42px; }
+    .pv-sub { font-size: 18px; }
+    .pv-cta { flex-direction: row; }
+    .pv-btn { width: auto; min-width: 220px; }
+    .pv-section { padding: 52px 0; }
+    .pv-cards { grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .pv-team { grid-template-columns: repeat(2, 1fr); }
+    .pv-reviews { grid-template-columns: repeat(2, 1fr); }
+    .pv-visit { padding: 34px 32px; }
+}
+</style></head>
+<body><div class="pv-root">
+<div class="pv-bar">Preview for Harika Motor Driving School, prepared 18 December 2026. Reply and it comes down.</div>
+<header class="pv-top"><div class="pv-wrap pv-top-inner"><span class="pv-brand">Harika Motor Driving School</span><a class="pv-top-call" href="tel:+919000609336">Call</a></div></header>
+<section class="pv-hero" style="background:linear-gradient(168deg, #3a2f21 0%, #2b2319 100%)"><div class="pv-wrap">
+<p class="pv-pill"><span class="pv-stars"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.5 5.1 5.6.8-4 3.9.9 5.6-5-2.7-5 2.7.9-5.6-4-3.9 5.6-.8z"/></svg><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.5 5.1 5.6.8-4 3.9.9 5.6-5-2.7-5 2.7.9-5.6-4-3.9 5.6-.8z"/></svg><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.5 5.1 5.6.8-4 3.9.9 5.6-5-2.7-5 2.7.9-5.6-4-3.9 5.6-.8z"/></svg><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.5 5.1 5.6.8-4 3.9.9 5.6-5-2.7-5 2.7.9-5.6-4-3.9 5.6-.8z"/></svg><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.5 5.1 5.6.8-4 3.9.9 5.6-5-2.7-5 2.7.9-5.6-4-3.9 5.6-.8z"/></svg></span> 4.9 stars, 390 Google reviews</p>
+<h1>Driving lessons beside BK Guda Park</h1><p class="pv-sub">A school beside BK Guda Park in Sanjeeva Reddy Nagar, teaching from half past five in the morning to half past eight at night, every day.</p>
+<div class="pv-cta"><a class="pv-btn pv-btn-wa" href="https://wa.me/919000609336?text=Hi%2C%20I%20would%20like%20to%20book%20driving%20lessons%20at%20Harika%20Motor%20Driving%20School" target="_blank" rel="noreferrer">Message on WhatsApp</a><a class="pv-btn pv-btn-ghost" href="tel:+919000609336">Call +91 90006 09336</a></div>
+</div></section>
+<section class="pv-section"><div class="pv-wrap"><p class="pv-eyebrow">What we offer</p><h2>What we do</h2><div class="pv-cards"><article class="pv-card"><span class="pv-icon" style="background:#f4efe6"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="2"/><circle cx="9" cy="11" r="2"/><path d="M6 16c.6-1.6 1.7-2.4 3-2.4s2.4.8 3 2.4"/><path d="M14.5 10h3.5M14.5 13h3.5"/></svg></span><h3>Car driving lessons</h3><p>Behind-the-wheel lessons at the timings you can actually make.</p></article><article class="pv-card"><span class="pv-icon" style="background:#f4efe6"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="6" width="17" height="12" rx="2"/><path d="M3.5 10h17"/><path d="M7 14h5"/></svg></span><h3>Licence test help</h3><p>Guidance through the RTO test and what it asks for.</p></article><article class="pv-card"><span class="pv-icon" style="background:#f4efe6"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.2"/><path d="M12 7.6V12l3 1.8"/></svg></span><h3>Open every day</h3><p>Half past five in the morning to half past eight at night.</p></article></div></div></section>
+<section class="pv-section"><div class="pv-wrap"><p class="pv-eyebrow">In their words</p><h2>What learners say</h2><div class="pv-reviews"><figure class="pv-review"><div class="pv-stars pv-stars-lg"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.5 5.1 5.6.8-4 3.9.9 5.6-5-2.7-5 2.7.9-5.6-4-3.9 5.6-.8z"/></svg><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.5 5.1 5.6.8-4 3.9.9 5.6-5-2.7-5 2.7.9-5.6-4-3.9 5.6-.8z"/></svg><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.5 5.1 5.6.8-4 3.9.9 5.6-5-2.7-5 2.7.9-5.6-4-3.9 5.6-.8z"/></svg><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.5 5.1 5.6.8-4 3.9.9 5.6-5-2.7-5 2.7.9-5.6-4-3.9 5.6-.8z"/></svg><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.5 5.1 5.6.8-4 3.9.9 5.6-5-2.7-5 2.7.9-5.6-4-3.9 5.6-.8z"/></svg></div><blockquote>Your teaching was clear, patient, and professional, which helped me gain confidence behind the wheel.</blockquote><figcaption>Google review · 4.9 from 390 reviews</figcaption></figure><figure class="pv-review"><div class="pv-stars pv-stars-lg"><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.5 5.1 5.6.8-4 3.9.9 5.6-5-2.7-5 2.7.9-5.6-4-3.9 5.6-.8z"/></svg><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.5 5.1 5.6.8-4 3.9.9 5.6-5-2.7-5 2.7.9-5.6-4-3.9 5.6-.8z"/></svg><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.5 5.1 5.6.8-4 3.9.9 5.6-5-2.7-5 2.7.9-5.6-4-3.9 5.6-.8z"/></svg><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.5 5.1 5.6.8-4 3.9.9 5.6-5-2.7-5 2.7.9-5.6-4-3.9 5.6-.8z"/></svg><svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M12 3.6l2.5 5.1 5.6.8-4 3.9.9 5.6-5-2.7-5 2.7.9-5.6-4-3.9 5.6-.8z"/></svg></div><blockquote>Best place to learn driving and a good way of communicating with customers.</blockquote><figcaption>Google review · 4.9 from 390 reviews</figcaption></figure></div></div></section>
+<section class="pv-section pv-alt"><div class="pv-wrap"><div class="pv-visit"><h2 class="pv-light">Visit us</h2>
+<p class="pv-line"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s6.5-5.6 6.5-10.4A6.5 6.5 0 0 0 5.5 10.6C5.5 15.4 12 21 12 21z"/><circle cx="12" cy="10.4" r="2.4"/></svg> 13/C, BK Guda Road, beside BK Guda Park, Sanjeeva Reddy Nagar, Hyderabad 500038</p><p class="pv-line"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.2"/><path d="M12 7.6V12l3 1.8"/></svg> Open every day, 5:30 am to 8:30 pm.</p>
+<div class="pv-cta"><a class="pv-btn pv-btn-wa" href="https://wa.me/919000609336?text=Hi%2C%20I%20would%20like%20to%20book%20driving%20lessons%20at%20Harika%20Motor%20Driving%20School" target="_blank" rel="noreferrer">Message on WhatsApp</a><a class="pv-btn pv-btn-outline" href="https://www.google.com/maps/place/Harika+motor+Driving+School" target="_blank" rel="noreferrer">Open in Google Maps</a></div>
+</div></div></section>
+<footer class="pv-foot"><div class="pv-wrap"><p>Harika Motor Driving School · Sanjeeva Reddy Nagar, Hyderabad</p><p class="pv-foot-small">Preview homepage by Ruthvik Vejju, software engineer.</p></div></footer>
+</div></body></html>
